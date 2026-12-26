@@ -678,3 +678,57 @@ Verify that the API can create a new product using the supplied request body.
 
 ### Remarks
 The API successfully simulated product creation. DummyJSON does not permanently save the new product.
+
+---
+
+## Test Case 017: Update an Existing Product
+
+**Test Case ID:** TC_PROD_017  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** PUT  
+**Endpoint:** `https://dummyjson.com/products/1`
+
+### Objective
+Verify that the API can update an existing product using the PUT method.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+- Product ID 1 exists in the practice dataset.
+
+### Request Body
+```json
+{
+  "title": "Updated QA Testing Product",
+  "price": 750,
+  "description": "Product updated during API testing practice"
+}
+```
+
+### Test Steps
+1. Open Postman.
+2. Select PUT as the HTTP method.
+3. Enter the endpoint.
+4. Open the Body tab.
+5. Select raw and choose JSON.
+6. Enter the request body.
+7. Click Send.
+8. Verify the response status code.
+9. Check the returned product ID and updated fields.
+
+### Expected Result
+- The API should return 200 OK.
+- The response should contain product ID 1.
+- The returned title, price, and description should match the request body.
+
+### Actual Result
+- The API returned 200 OK.
+- Product ID 1 was returned.
+- The title, price, and description matched the request body.
+
+### Test Status
+**PASS**
+
+### Remarks
+The API successfully simulated a product update. The changes are not permanently saved in DummyJSON.
