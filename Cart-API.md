@@ -47,7 +47,6 @@ Verify that the API successfully retrieves all available carts.
 
 The API successfully retrieved the available carts.
 
----
 
 ## Test Case 002: Retrieve a Single Cart
 
