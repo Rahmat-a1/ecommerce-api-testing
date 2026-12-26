@@ -544,3 +544,42 @@ Verify that the API returns all available product categories.
 
 ### Remarks
 The API successfully returned the product categories.
+
+---
+
+## Test Case 014: Get Product Category List
+
+**Test Case ID:** TC_PROD_014  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/category-list`
+
+### Objective
+Verify that the API returns a list of available product category names.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify that the response contains a list of category names.
+
+### Expected Result
+- The API should return 200 OK.
+- The response should contain a list of category names as strings.
+
+### Actual Result
+- The API returned 200 OK.
+- Category names were returned successfully in a list.
+
+### Test Status
+**PASS**
+
+### Remarks
+The category-list endpoint worked as expected.
