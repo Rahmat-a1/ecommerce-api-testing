@@ -180,7 +180,7 @@ The API successfully processed the search request and returned no matching produ
 
 ## Test Case 005: Sort Products by Price in Ascending Order
 
-**Test Case ID:** TC_PROD_005  
+**Test Case ID:** TC_PROD_005 
 **Module:** Products  
 **Test Type:** Positive Testing  
 **HTTP Method:** GET  
