@@ -143,3 +143,55 @@ Verify that the API successfully retrieves carts belonging to a specific user.
 ### Remarks
 
 The API successfully retrieved carts associated with the specified user.
+
+## Test Case 004: Add a New Cart
+
+**Test Case ID:** TC_CART_004  
+**Module:** Cart  
+**Test Type:** Positive Testing  
+**HTTP Method:** POST  
+**Endpoint:** `https://dummyjson.com/carts/add`
+
+### Objective
+
+Verify that the API successfully creates a new cart with the specified user and product details.
+
+### Preconditions
+
+- Postman is installed and accessible.
+- DummyJSON API is available.
+- User ID 1 exists in the practice dataset.
+- The specified product IDs exist in the practice dataset.
+
+### Test Steps
+
+1. Open Postman.
+2. Select POST as the HTTP method.
+3. Enter the endpoint.
+4. Select Body → raw → JSON.
+5. Enter the request body containing user ID, product IDs, and quantities.
+6. Click Send.
+7. Check the response status code.
+8. Verify the returned cart ID.
+9. Confirm that both products and their quantities match the request.
+
+### Expected Result
+
+- The API should return 201 Created.
+- The response should contain a newly created cart ID.
+- The response should contain both requested products.
+- The product quantities should match the submitted values.
+
+### Actual Result
+
+- The API returned 201 Created.
+- The returned cart ID was 209.
+- The response contained both products with the correct quantities.
+
+### Test Status
+
+**PASS**
+
+### Remarks
+
+The API successfully simulated the creation of a new cart. The new cart is not permanently stored in DummyJSON's dataset.
