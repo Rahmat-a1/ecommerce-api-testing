@@ -339,4 +339,43 @@ Verify that the API can skip a specified number of products and return the next 
 ### Remarks
 The skip and limit parameters worked as expected.
 
+---
 
+## Test Case 009: Search Products with a Result Limit
+
+**Test Case ID:** TC_PROD_009  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/search?q=phone&limit=3`
+
+### Objective
+Verify that the API can search for products and limit the number of matching results returned.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify that the returned products match the search term.
+7. Count the products returned.
+
+### Expected Result
+- The API should return 200 OK.
+- Products matching the search term should be returned.
+- A maximum of three products should be returned.
+
+### Actual Result
+- The API returned 200 OK.
+- Three phone-related products were returned.
+
+### Test Status
+**PASS**
+
+### Remarks
+The search and limit parameters worked as expected.
