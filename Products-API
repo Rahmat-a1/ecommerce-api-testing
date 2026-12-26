@@ -379,3 +379,43 @@ Verify that the API can search for products and limit the number of matching res
 
 ### Remarks
 The search and limit parameters worked as expected.
+
+---
+
+## Test Case 010: Verify Total Number of Products
+
+**Test Case ID:** TC_PROD_010  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products`
+
+### Objective
+Verify that the API returns the total number of products available.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Locate the `total` field in the response body.
+
+### Expected Result
+- The API should return 200 OK.
+- The response should contain a `total` field.
+- The total should be 194 for the current DummyJSON dataset.
+
+### Actual Result
+- The API returned 200 OK.
+- The response contained a `total` field with a value of 194.
+
+### Test Status
+**PASS**
+
+### Remarks
+The API returned the total product count successfully.
