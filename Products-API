@@ -216,3 +216,44 @@ Verify that products can be sorted by price in ascending order.
 
 ### Remarks
 The sorting functionality worked as expected.
+
+---
+
+## Test Case 006: Sort Products by Price in Descending Order
+
+**Test Case ID:** TC_PROD_006  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products?sortBy=price&order=desc`
+
+### Objective
+Verify that products can be sorted by price in descending order.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify that product prices are arranged from highest to lowest.
+
+### Expected Result
+- The API should return a successful response.
+- Products should be returned successfully.
+- Product prices should be arranged in descending order.
+
+### Actual Result
+- The API returned 200 OK.
+- Products were returned successfully.
+- Product prices were arranged from highest to lowest.
+
+### Test Status
+**PASS**
+
+### Remarks
+The descending price sorting functionality worked as expected.
