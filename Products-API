@@ -625,3 +625,56 @@ Verify that the API returns products belonging to a selected category.
 
 ### Remarks
 The category filtering functionality worked as expected.
+
+---
+
+## Test Case 016: Add a New Product
+
+**Test Case ID:** TC_PROD_016  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** POST  
+**Endpoint:** `https://dummyjson.com/products/add`
+
+### Objective
+Verify that the API can create a new product using the supplied request body.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Request Body
+```json
+{
+  "title": "QA Testing Practice Phone",
+  "description": "A sample product created for API testing practice",
+  "price": 499,
+  "category": "smartphones"
+}
+```
+
+### Test Steps
+1. Open Postman.
+2. Select POST as the HTTP method.
+3. Enter the endpoint.
+4. Open the Body tab.
+5. Select raw and choose JSON.
+6. Enter the request body.
+7. Click Send.
+8. Verify the response status code and returned product details.
+
+### Expected Result
+- The API should return 201 Created.
+- A new product ID should be assigned.
+- The returned product should contain the supplied title, price, and category.
+
+### Actual Result
+- The API returned 201 Created.
+- Product ID 195 was assigned.
+- The title, price, and category matched the request body.
+
+### Test Status
+**PASS**
+
+### Remarks
+The API successfully simulated product creation. DummyJSON does not permanently save the new product.
