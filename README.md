@@ -17,7 +17,6 @@ The project aims to verify API endpoints, validate responses, identify unexpecte
 - Postman
 - DummyJSON API
 - GitHub
-- Microsoft Excel
 
 ## Scope of Testing
 1. Products API
