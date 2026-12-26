@@ -826,3 +826,49 @@ Verify that the API can delete an existing product.
 
 ### Remarks
 The API successfully simulated product deletion. The product is not permanently removed from DummyJSON's stored dataset.
+
+
+## Test Case 020: Retrieve a Non-Existent Product
+
+**Test Case ID:** TC_PROD_020  
+**Module:** Products  
+**Test Type:** Negative Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/99999`
+
+### Objective
+
+Verify that the API returns an appropriate error when a user attempts to retrieve a product that does not exist.
+
+### Preconditions
+
+- Postman is installed and accessible.
+- DummyJSON API is available.
+- Product ID 99999 does not exist in the practice dataset.
+
+### Test Steps
+
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify that the response contains an appropriate error message.
+
+### Expected Result
+
+- The API should return 404 Not Found.
+- The response body should contain a product-not-found error message.
+
+### Actual Result
+
+- The API returned 404 Not Found.
+- The response body contained a product-not-found error message.
+
+### Test Status
+
+**PASS**
+
+### Remarks
+
+The API correctly handled the request for a non-existent product by returning a 404 Not Found response.
