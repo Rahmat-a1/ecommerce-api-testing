@@ -872,3 +872,53 @@ Verify that the API returns an appropriate error when a user attempts to retriev
 ### Remarks
 
 The API correctly handled the request for a non-existent product by returning a 404 Not Found response.
+
+---
+
+## Test Case 021: Retrieve Products from a Non-Existent Category
+
+**Test Case ID:** TC_PROD_021  
+**Module:** Products  
+**Test Type:** Negative Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/category/nonexistent-category`
+
+### Objective
+
+Verify how the API responds when a user requests products from a category that does not exist.
+
+### Preconditions
+
+- Postman is installed and accessible.
+- DummyJSON API is available.
+- The requested category does not exist in the practice dataset.
+
+### Test Steps
+
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify the response body.
+7. Confirm that the products array is empty.
+
+### Expected Result
+
+- The API should return 200 OK.
+- The response should contain an empty products array.
+- The total should be 0.
+
+### Actual Result
+
+- The API returned 200 OK.
+- The products array was empty.
+- The total was 0.
+
+### Test Status
+
+**PASS**
+
+### Remarks
+
+The API successfully processed the request and returned an empty result because the requested category had no matching products.
