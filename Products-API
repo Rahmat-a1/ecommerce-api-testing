@@ -502,3 +502,45 @@ Verify that the API returns products modified before a specified date.
 
 ### Remarks
 The modifiedBefore date filter worked as expected.
+
+---
+
+## Test Case 013: Get All Product Categories
+
+**Test Case ID:** TC_PROD_013  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/categories`
+
+### Objective
+Verify that the API returns all available product categories.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Count the categories returned.
+7. Verify that each category contains `slug`, `name`, and `url`.
+
+### Expected Result
+- The API should return 200 OK.
+- The response should contain a list of product categories.
+- Each category should contain the expected fields.
+
+### Actual Result
+- The API returned 200 OK.
+- A total of 24 categories were returned.
+- The expected category fields were present.
+
+### Test Status
+**PASS**
+
+### Remarks
+The API successfully returned the product categories.
