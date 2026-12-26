@@ -20,6 +20,50 @@ To verify that the API successfully retrieves a list of products.
 - Postman is installed.
 - API endpoint is accessible.
 
+---
+
+## Test Case 002: Retrieve a Single Product
+
+**Test Case ID:** TC_PROD_002
+
+**Module:** Products
+
+**Test Type:** Positive Testing
+
+**HTTP Method:** GET
+
+**Endpoint:** https://dummyjson.com/products/1
+
+### Objective
+To verify that the API retrieves the details of a specific product using its ID.
+
+### Preconditions
+- Internet connection is available.
+- Postman is installed.
+- The product ID exists.
+
+### Test Steps
+1. Open Postman.
+2. Create a new GET request.
+3. Enter the endpoint.
+4. Click Send.
+5. Inspect the response status code and response body.
+
+### Expected Result
+- The API should return HTTP status 200 OK.
+- The response should contain details of the requested product.
+- The returned product ID should be 1.
+- Product details such as title and price should be displayed.
+
+### Actual Result
+To be filled after execution.
+
+### Test Status
+Not Executed.
+
+### Remarks
+Verify that the returned product ID matches the requested ID.
+
 ### Test Steps
 1. Open Postman.
 2. Create a new GET request.
