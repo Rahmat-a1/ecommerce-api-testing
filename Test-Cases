@@ -77,10 +77,56 @@ Verify that the returned product ID matches the requested ID.
 - Each product should contain relevant details such as ID, title and price.
 
 ### Actual Result
-Product list returned successfully without errors.
+API returned the details of one product with HTTP status 200 OK
 
 ### Test Status
-Pending response body verification.
+pass
 
 ### Remarks
 Initial GET request executed successfully.
+
+---
+
+## Test Case 003: Search for a Product
+
+**Test Case ID:** TC_PROD_003
+
+**Module:** Products
+
+**Test Type:** Positive Testing
+
+**HTTP Method:** GET
+
+**Endpoint:** https://dummyjson.com/products/search?q=phone
+
+### Objective
+To verify that the API can search for products using a specified keyword.
+
+### Preconditions
+- Internet connection is available.
+- Postman is installed.
+- Products API endpoint is accessible.
+
+### Test Steps
+1. Open Postman.
+2. Create a new GET request.
+3. Enter the search endpoint.
+4. Use `phone` as the search keyword.
+5. Click Send.
+6. Inspect the response status code and response body.
+7. Verify the products returned by the search.
+
+### Expected Result
+- The API should return HTTP status 200 OK.
+- The response should contain a products array.
+- Products related to the search keyword should be returned.
+- The response should contain relevant product information such as ID, title and price.
+
+### Actual Result
+The API returned multiple phone-related products, including phone cases, chargers, earpods, screen protectors, selfie lamps and selfie sticks.
+
+### Test Status
+PASS (subject to confirming the response structure and product details).
+
+### Remarks
+The search returned phone-related accessories matching the search keyword. No error was observed during execution.
