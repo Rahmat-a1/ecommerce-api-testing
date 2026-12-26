@@ -296,3 +296,47 @@ Verify that the API can limit the number of products returned in a response.
 
 ### Remarks
 The limit parameter worked as expected.
+
+---
+
+## Test Case 008: Test Product Pagination Using Skip
+
+**Test Case ID:** TC_PROD_008  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products?limit=5&skip=5`
+
+### Objective
+Verify that the API can skip a specified number of products and return the next set of products.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Verify the number of products returned.
+7. Check the ID of the first returned product.
+
+### Expected Result
+- The API should return 200 OK.
+- Exactly five products should be returned.
+- The first returned product should have ID 6.
+
+### Actual Result
+- The API returned 200 OK.
+- Five products were returned.
+- The first returned product had ID 6.
+
+### Test Status
+**PASS**
+
+### Remarks
+The skip and limit parameters worked as expected.
+
+
