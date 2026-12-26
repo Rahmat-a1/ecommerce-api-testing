@@ -343,6 +343,48 @@ The skip and limit parameters worked as expected.
 
 ## Test Case 009: Search Products with a Result Limit
 
+---
+
+## Test Case 011: Filter Products by Last Modified Date
+
+**Test Case ID:** TC_PROD_011  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products?modifiedAfter=2026-06-01T00:00:00Z&select=title,meta`
+
+### Objective
+Verify that the API returns products modified after a specified date.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Locate the `meta.updatedAt` field.
+7. Verify that returned products have modification dates later than June 1, 2026.
+
+### Expected Result
+- The API should return 200 OK.
+- The response should contain product metadata.
+- All returned products should have an `updatedAt` date later than the specified date.
+
+### Actual Result
+- The API returned 200 OK.
+- The `meta.updatedAt` field was present.
+- Products modified after June 1, 2026, were returned.
+
+### Test Status
+**PASS**
+
+### Remarks
+The modifiedAfter date filter worked as expected.
+
 **Test Case ID:** TC_PROD_009  
 **Module:** Products  
 **Test Type:** Positive Testing  
