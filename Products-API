@@ -732,3 +732,54 @@ Verify that the API can update an existing product using the PUT method.
 
 ### Remarks
 The API successfully simulated a product update. The changes are not permanently saved in DummyJSON.
+
+---
+
+## Test Case 018: Partially Update a Product
+
+**Test Case ID:** TC_PROD_018  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** PATCH  
+**Endpoint:** `https://dummyjson.com/products/1`
+
+### Objective
+Verify that the API can update a specific product field without submitting the entire product object.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+- Product ID 1 exists in the practice dataset.
+
+### Request Body
+```json
+{
+  "price": 850
+}
+```
+
+### Test Steps
+1. Open Postman.
+2. Select PATCH as the HTTP method.
+3. Enter the endpoint.
+4. Open the Body tab.
+5. Select raw and choose JSON.
+6. Enter the request body containing only the price field.
+7. Click Send.
+8. Verify the response status code.
+9. Check that the returned product has the updated price.
+
+### Expected Result
+- The API should return 200 OK.
+- Product ID 1 should be returned.
+- The product price should be updated to 850.
+
+### Actual Result
+- The API returned 200 OK.
+- The product price was updated to 850.
+
+### Test Status
+**PASS**
+
+### Remarks
+The API successfully simulated a partial product update. Changes are not permanently saved in DummyJSON.
