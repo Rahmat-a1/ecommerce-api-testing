@@ -583,3 +583,45 @@ Verify that the API returns a list of available product category names.
 
 ### Remarks
 The category-list endpoint worked as expected.
+
+---
+
+## Test Case 015: Get Products by Category
+
+**Test Case ID:** TC_PROD_015  
+**Module:** Products  
+**Test Type:** Positive Testing  
+**HTTP Method:** GET  
+**Endpoint:** `https://dummyjson.com/products/category/smartphones`
+
+### Objective
+Verify that the API returns products belonging to a selected category.
+
+### Preconditions
+- Postman is installed and accessible.
+- DummyJSON API is available.
+
+### Test Steps
+1. Open Postman.
+2. Select GET as the HTTP method.
+3. Enter the endpoint.
+4. Click Send.
+5. Check the response status code.
+6. Count the products returned.
+7. Verify that each product belongs to the smartphones category.
+
+### Expected Result
+- The API should return 200 OK.
+- Products belonging to the smartphones category should be returned.
+- Each returned product should have `smartphones` as its category.
+
+### Actual Result
+- The API returned 200 OK.
+- 16 products were returned.
+- All returned products belonged to the smartphones category.
+
+### Test Status
+**PASS**
+
+### Remarks
+The category filtering functionality worked as expected.
